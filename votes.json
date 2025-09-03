@@ -1,0 +1,43 @@
+{
+  "votes": {
+    "Eng yaxshi fan o'qituvchisi - Kimyo - Holiqova Gulmira": 1,
+    "11-sinf - Eng yaxshi fan o'qituvchisi - Ona tili va adabiyot - Almatova Dilafruz": 1,
+    "11-sinf - Eng yaxshi sinf rahbar - Algebra va geometriya - Hushvaqova Sevara": 1,
+    "11-sinf - Eng fidoiy o'qituvchi - O'zbekiston tarixi, Jahon tarixi - Samatov Ixtiyor": 1,
+    "11-sinf - Eng yaxshi fan o'qituvchisi - Ingliz tili - Sodiqova Mavjuda": 1,
+    "11-sinf - Eng yaxshi sinf rahbar - Rus tili - Mamarazzaqova Lubov": 1,
+    "11-sinf - Eng fidoiy o'qituvchi - Rus tili - Mamarazzaqova Lubov": 1
+  },
+  "users": {
+    "62359394": {
+      "class": "11-sinf",
+      "step": "voting",
+      "name": "Abdujalilov Abdulloh",
+      "currentNomination": 2,
+      "votes": {
+        "Eng yaxshi fan o'qituvchisi": "Ingliz tili - Sodiqova Mavjuda",
+        "Eng yaxshi sinf rahbar": "Rus tili - Mamarazzaqova Lubov",
+        "Eng fidoiy o'qituvchi": "Rus tili - Mamarazzaqova Lubov"
+      },
+      "startedAt": "2025-09-03T08:56:27.067Z",
+      "completed": true,
+      "completedAt": "2025-09-03T08:56:38.390Z"
+    },
+    "7850090166": {
+      "class": "11-sinf",
+      "step": "voting",
+      "name": "Boymirzayeva Gulyora",
+      "currentNomination": 2,
+      "votes": {
+        "Eng yaxshi fan o'qituvchisi": "Ona tili va adabiyot - Almatova Dilafruz",
+        "Eng yaxshi sinf rahbar": "Algebra va geometriya - Hushvaqova Sevara",
+        "Eng fidoiy o'qituvchi": "O'zbekiston tarixi, Jahon tarixi - Samatov Ixtiyor"
+      },
+      "startedAt": "2025-09-03T08:49:27.818Z",
+      "completed": true,
+      "completedAt": "2025-09-03T08:49:37.734Z"
+    }
+  },
+  "votingActive": true,
+  "createdAt": "2025-09-03T08:43:41.330Z"
+}

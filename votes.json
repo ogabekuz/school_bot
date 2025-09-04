@@ -4,7 +4,7 @@
     "11-sinf - Eng yaxshi fan o'qituvchisi - Ona tili va adabiyot - Almatova Dilafruz": 1,
     "11-sinf - Eng yaxshi sinf rahbar - Algebra va geometriya - Hushvaqova Sevara": 1,
     "11-sinf - Eng fidoiy o'qituvchi - O'zbekiston tarixi, Jahon tarixi - Samatov Ixtiyor": 1,
-    "11-sinf - Eng yaxshi fan o'qituvchisi - Ingliz tili - Sodiqova Mavjuda": 1,
+    "11-sinf - Eng yaxshi fan o'qituvchisi - Ingliz tili - Sodiqova Mavjuda": 2,
     "11-sinf - Eng yaxshi sinf rahbar - Rus tili - Mamarazzaqova Lubov": 1,
     "11-sinf - Eng fidoiy o'qituvchi - Rus tili - Mamarazzaqova Lubov": 1
   },
@@ -36,6 +36,16 @@
       "startedAt": "2025-09-03T08:49:27.818Z",
       "completed": true,
       "completedAt": "2025-09-03T08:49:37.734Z"
+    },
+    "7826454037": {
+      "class": "11-sinf",
+      "step": "voting",
+      "name": "Abdujalilov Abdulloh",
+      "currentNomination": 1,
+      "votes": {
+        "Eng yaxshi fan o'qituvchisi": "Ingliz tili - Sodiqova Mavjuda"
+      },
+      "startedAt": "2025-09-03T18:30:12.208Z"
     }
   },
   "votingActive": true,
